@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/color_science", "crates/bench_engine"]
+resolver = "2"
