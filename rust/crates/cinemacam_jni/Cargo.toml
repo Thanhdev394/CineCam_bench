@@ -1,0 +1,13 @@
+[package]
+name = "cinemacam_jni"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "cinemacam_core"
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+bench_engine = { path = "../bench_engine" }
+color_science = { path = "../color_science" }
